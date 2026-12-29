@@ -1,0 +1,23 @@
+/* Housecall Curling page shell: the canvas carries the whole rink and HUD. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #07182e; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Arial Narrow", Arial, Helvetica, sans-serif;
+  color: #eaf4ff;
+}
+#stage { width: min(1280px, 100vw); }
+#rink {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  background: #0a2242;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback { margin: 6px 2px; font-size: 14px; letter-spacing: .04em; color: #9fc3e8; }
