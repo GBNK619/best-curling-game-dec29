@@ -49,3 +49,5 @@ Real headless-Chromium renders of the game itself, seeded to honest
 mid-match positions via `?demo=` (cover = sweep window mid-draw in end 5,
 then takeout aim, end scoring, title over a dressed house). Never edited
 or composited.
+
+Validated locally before submission.
